@@ -59,10 +59,8 @@ The gallery has three columns on desktop, two below 750px and one below 500px. T
 
 In the repository settings, select **Pages → Deploy from a branch**, then select the `master` branch and the `/ (root)` folder. Save and wait for deployment to finish.
 
----
+## 👤 Author
 
-<div align="center">
+<img src="https://github.com/adilzhandev.png" width="40" align="left">
 
-**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · SE-2526 · Astana IT University
-
-</div>
+**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · Astana IT University
