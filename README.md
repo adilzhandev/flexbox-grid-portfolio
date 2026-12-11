@@ -6,12 +6,12 @@
 
 Assignment 2 · *Web Technologies 1* · Astana IT University
 
-### [🔗 Open the live website](https://adilzhandev.github.io/AITU-WT-A2/)
+### [🔗 Open the live website](https://adilzhandev.github.io/flexbox-grid-portfolio/)
 
 ![HTML5](https://img.shields.io/badge/HTML5-markup-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-styles-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-222222?style=flat-square&logo=githubpages&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-WT-A2?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-WT-A2?style=flat-square)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-222222?style=flat-square&logo=githubpages&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/flexbox-grid-portfolio?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/flexbox-grid-portfolio?style=flat-square)
 
 [Published website](#published-website) •
 [Pages](#pages) •
@@ -27,8 +27,8 @@ A simple personal website made with HTML and CSS. All nine images were supplied 
 
 ## Published website
 
-- Website: https://adilzhandev.github.io/AITU-WT-A2/
-- Repository: https://github.com/adilzhandev/AITU-WT-A2
+- Website: https://adilzhandev.github.io/flexbox-grid-portfolio/
+- Repository: https://github.com/adilzhandev/flexbox-grid-portfolio
 
 ## Pages
 
