@@ -1,14 +1,34 @@
-# Assignment 2 — Flexbox and CSS Grid
+<div align="center">
 
-**Student:** Adilzhan Kuandykov  
-**Group:** SE-2526
+# 🎨 Flexbox & CSS Grid
+
+**A personal website with Flexbox navigation, Grid layouts and a responsive gallery.**
+
+Assignment 2 · *Web Technologies 1* · Astana IT University
+
+### [🔗 Open the live website](https://adilzhandev.github.io/AITU-WT-A2/)
+
+![HTML5](https://img.shields.io/badge/HTML5-markup-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-styles-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-222222?style=flat-square&logo=githubpages&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-WT-A2?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-WT-A2?style=flat-square)
+
+[Published website](#published-website) •
+[Pages](#pages) •
+[Open locally](#open-locally) •
+[Responsive layout](#responsive-layout) •
+[Publish with GitHub Pages](#publish-with-github-pages)
+
+</div>
+
+---
 
 A simple personal website made with HTML and CSS. All nine images were supplied by the student. No frameworks, JavaScript or build tools are required.
 
 ## Published website
 
-- Website: https://adilzhandev.github.io/web-assignment2/
-- Repository: https://github.com/adilzhandev/web-assignment2
+- Website: https://adilzhandev.github.io/AITU-WT-A2/
+- Repository: https://github.com/adilzhandev/AITU-WT-A2
 
 ## Pages
 
@@ -39,3 +59,10 @@ The gallery has three columns on desktop, two below 750px and one below 500px. T
 
 In the repository settings, select **Pages → Deploy from a branch**, then select the `master` branch and the `/ (root)` folder. Save and wait for deployment to finish.
 
+---
+
+<div align="center">
+
+**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · SE-2526 · Astana IT University
+
+</div>
